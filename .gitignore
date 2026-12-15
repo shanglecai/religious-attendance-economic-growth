@@ -1,0 +1,27 @@
+# Local and derived data
+data/raw/
+data/derived/
+data/*.dta
+data/*.sav
+data/*.csv
+data/*.xlsx
+data/*.zip
+!data/README.md
+
+# Withhold the submitted group manuscript and editable drafts by default
+*.pdf
+*.docx
+
+# Generated results
+output/
+results/tables/*.xlsx
+*.log
+*.smcl
+*.ster
+*.gph
+
+# Operating-system and editor files
+.DS_Store
+.Rhistory
+*.swp
+*~

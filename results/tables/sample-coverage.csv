@@ -1,0 +1,42 @@
+country,country_code,observations,first_year,last_year
+Albania,ALB,5,1991,2008
+Austria,AUT,17,1993,2016
+Belarus,BLR,5,1992,2011
+Belgium,BEL,20,1991,2015
+Bosnia and Herzegovina,BIH,2,2001,2008
+Bulgaria,BGR,18,1991,2013
+Croatia,HRV,11,1999,2016
+Cyprus,CYP,17,1996,2012
+Czech Republic,CZE,25,1991,2015
+Denmark,DNK,19,1991,2014
+Estonia,EST,18,1996,2015
+Finland,FIN,19,1995,2015
+France,FRA,22,1991,2015
+Georgia,GEO,7,1992,2016
+Germany,DEU,21,1991,2016
+Greece,GRC,14,1991,2011
+Hungary,HUN,23,1992,2015
+Iceland,ISL,8,1999,2016
+Ireland,IRL,20,1991,2014
+Italy,ITA,16,1991,2013
+Latvia,LVA,17,1996,2016
+Lithuania,LTU,13,1997,2015
+Luxembourg,LUX,13,1991,2010
+Malta,MLT,9,1999,2010
+Moldova,MDA,4,1996,2008
+Montenegro,MNE,2,2001,2008
+Netherlands,NLD,19,1991,2014
+Norway,NOR,24,1991,2015
+Poland,POL,19,1991,2015
+Portugal,PRT,22,1991,2015
+Romania,ROU,13,1991,2012
+Russian Federation,RUS,21,1991,2015
+Serbia,SRB,3,1996,2008
+Slovak Republic,SVK,17,1996,2016
+Slovenia,SVN,18,1997,2015
+Spain,ESP,25,1991,2016
+Sweden,SWE,20,1994,2016
+Switzerland,CHE,19,1996,2015
+Turkey,TUR,12,2000,2015
+Ukraine,UKR,9,1992,2013
+United Kingdom,GBR,24,1991,2014
